@@ -180,6 +180,7 @@
 "privacy.link": "Lee la política de privacidad",
 "what.title": "¿Qué es AllShots?",
 "what.body": "AllShots es una app para compartir fotos con un código QR en bodas, cumpleaños, fiestas y otros eventos. El anfitrión crea el evento en la app para iPhone<span data-host> o en la web, en <a href=\"https://host.allshots.app/\">host.allshots.app</a>,</span> y comparte un único código QR. Los invitados lo escanean y toman fotos desde el navegador de su teléfono, sin necesidad de app ni de cuenta, y cada foto llega a un único álbum en vivo que controla el anfitrión, listo para descargarse en un solo ZIP. Todos los eventos son gratis hasta 10&nbsp;invitados; para eventos más grandes se paga una sola vez por evento, sin necesidad de suscripción.",
+"what.rating": "Valorada con 4,6 de 5 en la <a href=\"https://apps.apple.com/us/app/id6777402204\">App Store de EE. UU.</a> (33 valoraciones, diciembre de 2026).",
 "faq.title": "Buenas preguntas.",
 "faq.intro": "Para cualquier otra cosa, escribe a <a href=\"mailto:allshots.app@gmail.com\">allshots.app@gmail.com</a>.",
 "faq.q1": "¿Los invitados tienen que descargar una app?",

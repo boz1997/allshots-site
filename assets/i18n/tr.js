@@ -180,6 +180,7 @@
 "privacy.link": "Gizlilik politikasını oku",
 "what.title": "AllShots nedir?",
 "what.body": "AllShots; düğünler, doğum günleri, partiler ve diğer etkinlikler için QR kodlu bir fotoğraf paylaşım uygulamasıdır. Etkinlik sahibi iPhone uygulamasında<span data-host> ya da web’de <a href=\"https://host.allshots.app/\">host.allshots.app</a> adresinde</span> bir etkinlik oluşturur ve tek bir QR kodu paylaşır. Misafirler kodu tarayıp telefonlarının tarayıcısından çeker; uygulama da hesap da gerekmez. Her fotoğraf, etkinlik sahibinin yönettiği tek bir canlı albüme düşer ve tek bir ZIP olarak indirilebilir. Her etkinlik 10 misafire kadar ücretsizdir; daha büyük etkinlikler için etkinlik başına tek seferlik ödeme yapılır, abonelik gerekmez.",
+"what.rating": "<a href=\"https://apps.apple.com/us/app/id6777402204\">ABD App Store</a>’da 5 üzerinden 4,6 puan (33 değerlendirme, Aralık 2026).",
 "faq.title": "Güzel sorular.",
 "faq.intro": "Başka soruların için <a href=\"mailto:allshots.app@gmail.com\">allshots.app@gmail.com</a> adresine yaz.",
 "faq.q1": "Misafirlerin uygulama indirmesi gerekiyor mu?",
