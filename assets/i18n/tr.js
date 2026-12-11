@@ -198,7 +198,7 @@
 "faq.q7": "Misafir listem büyürse ne olur?",
 "faq.a7": "Aynı etkinliği istediğin zaman uygulamadan yükseltebilirsin.",
 "faq.q8": "Misafirler video çekebilir mi?",
-"faq.a8": "Evet, Sınırsız planda; her video en fazla 3 dakika olabilir.",
+"faq.a8": "Evet, Sınırsız planda; her video en fazla 10 dakika olabilir.",
 "faq.q9": "Fotoğraflar tam çözünürlükte mi kaydedilir?",
 "faq.a9": "Hayır. Fotoğraflar, mekânın Wi-Fi ağında hızlı yüklensin diye telefonda önceden yeniden boyutlandırılır: uygulamada 1920&nbsp;px genişliğe, tarayıcıda uzun kenarı 1600&nbsp;px olacak şekilde. Telefonda yeniden kodlanmaları konum verilerini de siler. Videolar yeniden kodlanmaz.",
 "faq.q10": "Fotoğraflar ne kadar süre saklanır?",

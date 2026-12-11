@@ -198,7 +198,7 @@
 "faq.q7": "Was ist, wenn meine Gästeliste wächst?",
 "faq.a7": "Werte dasselbe Event jederzeit in der App auf.",
 "faq.q8": "Können Gäste Videos aufnehmen?",
-"faq.a8": "Ja, im Unbegrenzt-Plan, bis zu 3 Minuten pro Clip.",
+"faq.a8": "Ja, im Unbegrenzt-Plan, bis zu 10 Minuten pro Clip.",
 "faq.q9": "Werden Fotos in voller Auflösung gespeichert?",
 "faq.a9": "Nein. Fotos werden vor dem Upload auf dem Handy verkleinert, in der App auf 1920&nbsp;px Breite und im Browser auf 1600&nbsp;px an der längeren Seite, damit sie auch im WLAN vor Ort schnell hochgeladen sind. Durch das Neukodieren auf dem Handy werden außerdem die Standortdaten entfernt. Videos werden nicht neu kodiert.",
 "faq.q10": "Wie lange werden Fotos aufbewahrt?",

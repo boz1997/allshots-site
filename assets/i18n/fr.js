@@ -198,7 +198,7 @@
 "faq.q7": "Et si ma liste d’invités s’allonge ?",
 "faq.a7": "Passez le même événement à un forfait supérieur depuis l’app, à tout moment.",
 "faq.q8": "Les invités peuvent-ils enregistrer des vidéos ?",
-"faq.a8": "Oui, avec le forfait Illimité, jusqu’à 90 secondes par vidéo.",
+"faq.a8": "Oui, avec le forfait Illimité, jusqu’à 10 minutes par vidéo.",
 "faq.q9": "Les photos sont-elles enregistrées en pleine résolution ?",
 "faq.a9": "Non. Les photos sont redimensionnées sur le téléphone avant l’envoi, à 1920&nbsp;px de large dans l’app et à 1600&nbsp;px sur le grand côté dans le navigateur, pour être envoyées rapidement sur le Wi-Fi du lieu. Leur réencodage sur le téléphone supprime aussi leurs données de localisation. Les vidéos ne sont pas réencodées.",
 "faq.q10": "Combien de temps les photos sont-elles conservées ?",

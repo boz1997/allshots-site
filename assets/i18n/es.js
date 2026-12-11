@@ -198,7 +198,7 @@
 "faq.q7": "¿Y si crece mi lista de invitados?",
 "faq.a7": "Mejora el mismo evento desde la app cuando quieras.",
 "faq.q8": "¿Los invitados pueden grabar vídeo?",
-"faq.a8": "Sí, con el plan Ilimitado, hasta 3&nbsp;minutos por clip.",
+"faq.a8": "Sí, con el plan Ilimitado, hasta 10&nbsp;minutos por clip.",
 "faq.q9": "¿Las fotos se guardan a resolución completa?",
 "faq.a9": "No. Las fotos se redimensionan en el teléfono antes de subirse, a 1920&nbsp;px de ancho en la app y, en el navegador, a 1600&nbsp;px en el lado más largo, para que se suban rápido con el Wi-Fi del lugar. Al recodificarlas en el teléfono, además, se eliminan sus datos de ubicación. Los vídeos no se recodifican.",
 "faq.q10": "¿Cuánto tiempo se guardan las fotos?",

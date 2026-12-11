@@ -204,7 +204,7 @@
 "faq.q7": "What if my guest list grows?",
 "faq.a7": "Upgrade the same event from the app at any time.",
 "faq.q8": "Can guests record video?",
-"faq.a8": "Yes, on the Unlimited plan, up to 3 minutes per clip.",
+"faq.a8": "Yes, on the Unlimited plan, up to 10 minutes per clip.",
 "faq.q9": "Are photos saved in full resolution?",
 "faq.a9": "No. Photos are resized on the phone before upload, to 1920&nbsp;px wide in the app and 1600&nbsp;px on the long edge in the browser, so they upload quickly on venue Wi-Fi. Re-encoding them on the phone also removes their location data. Videos aren’t re-encoded.",
 "faq.q10": "How long are photos kept?",
