@@ -25,7 +25,7 @@ Pay once, per event. Start free; all plans are one-time purchases for a single e
 - Starter: Free. Up to 10 guests, 50 photos, live shared gallery, QR & 6-character code, photos kept 7 days after the first upload.
 - Small: $3.99 / event. Up to 20 guests, unlimited photos, no automatic deletion, everything in Starter.
 - Medium: $14.99 / event. Up to 50 guests, unlimited photos, memory book (written notes from guests), voice memories (spoken messages), everything in Small.
-- Unlimited: $29.99 / event. Unlimited guests, video capture (videos up to 90 s), everything in Medium.
+- Unlimited: $29.99 / event. Unlimited guests, video capture (videos up to 10 min), everything in Medium.
 
 Every plan includes the live shared gallery, QR & code, disposable mode and a full album download (ZIP).
 
