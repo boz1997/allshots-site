@@ -160,7 +160,7 @@
 "price.n4": "Illimité",
 "price.n4note": "Aucune limite d’invités, et le seul forfait avec la vidéo.",
 "price.vShotsInf": "10 à 72, ou",
-"price.vVideo": "Jusqu’à 90&nbsp;s",
+"price.vVideo": "Jusqu’à 3&nbsp;min",
 "price.webFree": "Créer gratuitement en ligne",
 "price.webBuy": "Acheter en ligne",
 "price.f1": "Achat unique par événement, dans l’app AllShots pour iPhone. Prix en USD ; l’App Store facture dans votre devise locale, et les prix peuvent varier selon la région.",
